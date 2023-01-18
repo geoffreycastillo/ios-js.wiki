@@ -1,4 +1,4 @@
-You can use `ios.js` on Qualtrics with four simple steps. 
+You can use `ios.js` on Qualtrics in four simple steps. 
 
 # Install `ios.js`
 
