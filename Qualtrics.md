@@ -12,7 +12,7 @@ If you use the IOS scale on multiple pages:
 
 ```
 <script src="https://cdn.jsdelivr.net/npm/interactjs@1.10.17/dist/interact.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js/ios.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@0.1.0/ios.min.js"></script>
 ```
 
 # Create embedded data elements
@@ -65,7 +65,7 @@ Qualtrics.SurveyEngine.addOnUnload(function()
 
 ```
 <script src="https://cdn.jsdelivr.net/npm/interactjs@1.10.17/dist/interact.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js/ios.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@0.1.0/ios.min.js"></script>
 ```
 
 - in the `addOnReady()` function, replace `/*Place your JavaScript here to run when the page is fully displayed*/` by:
