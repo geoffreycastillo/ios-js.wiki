@@ -70,6 +70,8 @@ Qualtrics.SurveyEngine.addOnUnload(function()
 <script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@0.1.0/ios.min.js"></script>
 ```
 
+Here again you can replace `0.1.0` with the version you want [in the releases](https://github.com/geoffreycastillo/ios-js/releases).
+
 - in the `addOnReady()` function, replace `/*Place your JavaScript here to run when the page is fully displayed*/` by:
 
 ```
