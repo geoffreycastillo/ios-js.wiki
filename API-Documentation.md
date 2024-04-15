@@ -24,7 +24,9 @@ Instantiate the IOS widget
 | [options.type] | <code>&#x27;continuous&#x27;</code> \| <code>&#x27;step-choice&#x27;</code> \| <code>&#x27;original&#x27;</code> | <code>&#x27;continuous&#x27;</code> | Choose between Continuous, Step-choice, or original IOS |
 | [options.numberCirles] | <code>number</code> | <code>7</code> | Number of circles (original and Step-choice only) |
 | [options.circleDiameter] | <code>number</code> | <code>100</code> | Initial diameter of the circles |
-| [options.unbalanced] | <code>boolean</code> | <code>false</code> | If true, the circles will be unbalanced (original and Step-choice only) |
+| [options.extended] | <code>&#x27;unbalanced&#x27;</code> \| <code>&#x27;ios11&#x27;</code> \| <code>&#x27;ios11-fixed-diameter&#x27;</code> | <code>false</code> | Whether to include intermediate circles in the first half (for 'unbalanced') or in the first and last third (for 'ios11') (original and Step-choice only). If 'ios11-fixed-diameter', the circles will have a fixed diameter, and the number of circles has to be 11. |
+| [options.unbalanced] | <code>boolean</code> | <code>false</code> | If true, there are twice as many circles in the first half (original and Step-choice only) |
+| [options.ios11] | <code>boolean</code> | <code>false</code> | If true, there are twice as many circles in the first and last third, inspired by IOS11 (original and Step-choice only) |
 | [options.you] | <code>string</code> | <code>&quot;&#x27;You&#x27;&quot;</code> | String for the left circle |
 | [options.other] | <code>string</code> | <code>&quot;&#x27;Other&#x27;&quot;</code> | String for the right circle |
 | [options.buttonsClass] | <code>string</code> | <code>&quot;&#x27;&#x27;&quot;</code> | Additional class to pass to the buttons: circles if using original IOS, arrows if using Step-choice IOS |
