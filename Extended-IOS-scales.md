@@ -10,10 +10,11 @@ We offer two methods of extension:
 ## Implementation
 
 Both methods start by doubling the number of circles to add intermediate circles.
+Starting from `numberCircles: n`, the resulting number of circles will be `n * 2 - 1`.
+(`-1` because we need to remove the last intermediate circle as well.)
 For example, an IOS scale with 7 circles effectively becomes an IOS scale with 13 circles when extended.
-`extended: 'unbalanced'` and `extended: 'ios11'` differ in which intermediate circles are removed.
 
-The extension methods impose different requirements on the number of pairs of circles: for `extended: 'unbalanced'`, the division of the number of intermediate circles circles by 2 should result in an integer; and for `extended: 'unbalanced'`, the division by 3 should result in an integer.
+Then, the extension methods impose different requirements on the number of pairs of circles: for `extended: 'unbalanced'`, the division of the number of intermediate circles circles by 2 should result in an integer; and for `extended: 'unbalanced'`, the division by 3 should result in an integer.
 
 The table below shows which circles are removed depending on the number of circles chosen and of the extension method.
 
@@ -30,6 +31,15 @@ The table below shows which circles are removed depending on the number of circl
 | 11 | 21 | 12, 14, 16, 18, 20 | - |
 | 12 | - | - | - |
 | 13 | 25 | 14, 16, 18, 20, 22, 24 | 10, 12, 14, 16 |
+
+## Values recorded
+
+When using either method, the property `currentCircle` will be between 1 and `2 * numberCircles - 1`.
+For example, with `numberCirles: 7`, `currentCircle` will range between 1 and 13.
+
+For convenience, the property `currentCircleRecoded` is also reported.
+This value ranges between 1 and `numberCircles`.
+The intermediate circles are reported as half circles (1.5, 2.5, ...), and the original circles are reported as integers (1, 2, ...).
 
 ## IOS design features and IOS11
 
