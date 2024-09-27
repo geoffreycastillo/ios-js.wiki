@@ -16,7 +16,7 @@ For example, an IOS scale with 7 circles effectively becomes an IOS scale with 1
 
 Then, the extension methods have different requirements on the number of pairs of circles to start from:
 - for `extended: 'unbalanced'`, the result of `(n - 1) / 2` should be an integer
-- for `extended: 'unbalanced'`, the result of `(n - 1) / 3` should be an integer
+- for `extended: 'ios11'`, the result of `(n - 1) / 3` should be an integer
 
 (`(n - 1)` is the maximum number of intermediate circles one can add to an IOS scale with `n` circles)
 
