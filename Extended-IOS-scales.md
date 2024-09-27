@@ -20,6 +20,8 @@ Then, the extension methods have different requirements on the number of pairs o
 
 (`(n - 1)` is the maximum number of intermediate circles one can add to an IOS scale with `n` circles)
 
+Finally, we generate the extended IOS scales by removing some intermediate circles.
+The extensions differ in which intermediate circles are removed.
 The table below shows which circles are removed depending on the number of circles chosen and of the extension method.
 
 |`numberCirles`|becomes IOS with ... pairs of circles| Pairs of circles removed if `extended: 'unbalanced'`| Pairs of circles removed if `extended: 'ios11'`|
