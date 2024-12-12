@@ -5,7 +5,7 @@ As we suggest [in our paper](https://geoffreycastillo.com/pdf/Beranek,Castillo-C
 
 We offer two methods of extension:
 - `extended: 'unbalanced'` adds intermediate circles in the first half of the scale
-- `extended: 'ios11'` adds intermediate circles in the first and last third of scale, an option inspired by the [IOS11 of Malte Baader, Chris Starmer, Fabio Tufano and Simon Gächter](https://www.nottingham.ac.uk/cedex/news/papers/2023-10.aspx).
+- `extended: 'ios11'` adds intermediate circles in the first and last third of scale, an option inspired by the [IOS11 of Malte Baader, Chris Starmer, Fabio Tufano and Simon Gächter](https://www.nature.com/articles/s41598-024-58042-6).
 
 ## Implementation
 
