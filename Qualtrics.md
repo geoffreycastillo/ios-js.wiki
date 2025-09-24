@@ -12,10 +12,10 @@ If you use the IOS scale on multiple pages:
 
 ```
 <script src="https://cdn.jsdelivr.net/npm/interactjs@1.10.17/dist/interact.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@0.1.0/ios.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@X.X.X/ios.min.js"></script>
 ```
 
-You can replace `0.1.0` with the version you want [in the releases](https://github.com/geoffreycastillo/ios-js/releases).
+Replace `X.X.X` with the version you want [in the releases](https://github.com/geoffreycastillo/ios-js/releases), for example `0.3.0`.
 
 # Create embedded data elements
 
@@ -63,14 +63,14 @@ Qualtrics.SurveyEngine.addOnUnload(function()
 });
 ```
 
-- if you are only using the IOS scale on this page and have thus not installed ` ios.js` in the first step, in the `addOnload()` function replace `/*Place your JavaScript here to run when the page loads*/` by:
+- if you are only using the IOS scale on this page and have thus not installed `ios.js` in the first step, in the `addOnload()` function replace `/*Place your JavaScript here to run when the page loads*/` by:
 
 ```
 <script src="https://cdn.jsdelivr.net/npm/interactjs@1.10.17/dist/interact.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@0.1.0/ios.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/geoffreycastillo/ios-js@X.X.X/ios.min.js"></script>
 ```
 
-Here again you can replace `0.1.0` with the version you want [in the releases](https://github.com/geoffreycastillo/ios-js/releases).
+Here again replace `X.X.X`.
 
 - in the `addOnReady()` function, replace `/*Place your JavaScript here to run when the page is fully displayed*/` by:
 
@@ -80,10 +80,10 @@ Here again you can replace `0.1.0` with the version you want [in the releases](h
     });
 
     document.getElementById('ios-continuous').addEventListener(
-        'mousedown',
+        'pointerdown',
         () => {
             window.addEventListener(
-                'mouseup',
+                'pointerup',
                 () => {
                     Qualtrics.SurveyEngine.setEmbeddedData('ios-overlap', iosContinuous.proportionOverlap);
                     Qualtrics.SurveyEngine.setEmbeddedData('ios-distance', iosContinuous.proportionDistance);
